@@ -169,9 +169,104 @@ img {
 
 /* Hero */
 .hero {
-  padding: 84px 0 68px;
+  padding: 88px 0 72px;
   text-align: center;
   position: relative;
+  overflow: hidden;
+}
+
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.92;
+  mask-image: radial-gradient(ellipse 72% 82% at 50% 50%, #000 50%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 72% 82% at 50% 50%, #000 50%, transparent 100%);
+}
+
+.hero-globe-svg {
+  width: min(860px, 118vw);
+  height: auto;
+  overflow: visible;
+}
+
+.globe-meridians ellipse {
+  animation: meridianPulse 12s ease-in-out infinite alternate;
+}
+
+@keyframes meridianPulse {
+  from {
+    stroke-opacity: 0.14;
+  }
+  to {
+    stroke-opacity: 0.30;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .globe-meridians ellipse,
+  .sat-marker {
+    animation: none !important;
+  }
+  .sat-marker animateMotion {
+    display: none;
+  }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.nav-links a.is-active {
+  color: var(--accent);
+}
+
+.privacy-page .section {
+  padding-top: 40px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.back-link:hover {
+  color: var(--accent);
+}
+
+.page-title {
+  margin: 0 0 10px;
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.summary-title {
+  margin: 0 0 8px;
+  font-size: clamp(20px, 2.5vw, 24px);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.policy-block h2 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.policy-contact {
+  margin-top: 20px;
 }
 
 .hero-emblem-wrap {

@@ -84,6 +84,11 @@
         "如本隐私政策有重大更新，我们会更新本页面的修订日期，并在应用内提示您重新查阅与确认。如对隐私保护有任何疑问，请通过下方邮箱联系我们。",
       contact_title: "需要帮助或有建议？",
       contact_desc: "欢迎反馈问题、提出功能建议，或咨询隐私与数据相关事宜。",
+      privacy_summary_title: "隐私优先 · 零位置上传",
+      privacy_read_full: "查看完整隐私政策 →",
+      privacy_back_home: "← 返回首页",
+      privacy_meta_title: "隐私政策 — GNSS Pro",
+      footer_home: "首页",
       footer_rights: "© 2026 GNSS Pro. 保留所有权利。",
       footer_guide: "使用说明",
       footer_privacy: "隐私政策",
@@ -174,6 +179,11 @@
         "If this Privacy Policy changes materially, we will update the revision date on this page and prompt you to review it in the app. For any privacy questions, please reach out via the email below.",
       contact_title: "Questions or Feedback?",
       contact_desc: "Reach out for bug reports, feature ideas, or privacy inquiries.",
+      privacy_summary_title: "Privacy First · Zero Location Uploads",
+      privacy_read_full: "Read Full Privacy Policy →",
+      privacy_back_home: "← Back to Home",
+      privacy_meta_title: "Privacy Policy — GNSS Pro",
+      footer_home: "Home",
       footer_rights: "© 2026 GNSS Pro. All rights reserved.",
       footer_guide: "User Guide",
       footer_privacy: "Privacy Policy",
@@ -192,21 +202,24 @@
 
   function applyLanguage(lang) {
     const dict = resources[lang] || resources.en;
+    const isPrivacyPage = document.documentElement.getAttribute("data-page") === "privacy";
+    const resolvedTitle = isPrivacyPage ? dict.privacy_meta_title : dict.meta_title;
+    const resolvedDesc = isPrivacyPage ? dict.privacy_desc : dict.meta_description;
     document.documentElement.lang = lang === "zh" ? "zh-Hans" : "en";
-    document.title = dict.meta_title;
+    document.title = resolvedTitle;
 
     const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", dict.meta_description);
+    if (metaDesc) metaDesc.setAttribute("content", resolvedDesc);
     const metaKeywords = document.querySelector('meta[name="keywords"]');
     if (metaKeywords && dict.meta_keywords) metaKeywords.setAttribute("content", dict.meta_keywords);
     const ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.setAttribute("content", dict.meta_title);
+    if (ogTitle) ogTitle.setAttribute("content", resolvedTitle);
     const ogDesc = document.querySelector('meta[property="og:description"]');
-    if (ogDesc) ogDesc.setAttribute("content", dict.meta_description);
+    if (ogDesc) ogDesc.setAttribute("content", resolvedDesc);
     const twTitle = document.querySelector('meta[name="twitter:title"]');
-    if (twTitle) twTitle.setAttribute("content", dict.meta_title);
+    if (twTitle) twTitle.setAttribute("content", resolvedTitle);
     const twDesc = document.querySelector('meta[name="twitter:description"]');
-    if (twDesc) twDesc.setAttribute("content", dict.meta_description);
+    if (twDesc) twDesc.setAttribute("content", resolvedDesc);
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
