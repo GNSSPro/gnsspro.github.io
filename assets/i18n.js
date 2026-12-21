@@ -5,17 +5,22 @@
     zh: {
       meta_title: "GNSS Pro — 免费无广告、隐私优先的 GNSS 定位与 3D 轨道工具",
       meta_description:
-        "GNSS Pro 是一款永久免费、无广告、零位置上传的 iOS 专业 GNSS 定位与轨道工具，支持 134 个大地基准面、EGM2008 高程模型、真实比例 3D CelesTrak 卫星轨道预测与离线航点导航。",
+        "GNSS Pro 是一款免费、无广告、零位置上传的 HarmonyOS 与 iOS 专业 GNSS 定位与轨道工具，支持 134 个大地基准面、EGM2008 高程模型、真实比例 3D CelesTrak 卫星轨道预测与离线航点导航。",
       meta_keywords:
-        "GNSS Pro,北斗定位,GPS定位,星图,卫星轨道,3D地球,坐标转换,UTM,MGRS,USNG,Maidenhead,EGM2008,大地基准面,罗盘,航点导航,GPX,免费,无广告,离线隐私,CelesTrak,iOS",
+        "GNSS Pro,北斗定位,GPS定位,星图,卫星轨道,3D地球,坐标转换,UTM,MGRS,USNG,Maidenhead,EGM2008,大地基准面,罗盘,航点导航,GPX,免费,无广告,离线隐私,CelesTrak,HarmonyOS,鸿蒙,iOS",
       nav_features: "功能特性",
       nav_guide: "使用说明",
       nav_privacy: "隐私政策",
       nav_contact: "联系我们",
-      hero_badge: "iOS 17+ · 隐私优先 · 本地离线计算",
+      hero_badge: "HarmonyOS · iOS · 隐私优先 · 本地离线计算",
       hero_title: "精密定位，尽在掌握",
       hero_subtitle:
         "专为户外探索、野外测绘与天文观测打造的暗色仪器风格 GNSS 工具。集成 134 个大地基准面、EGM2008 水准面模型与基于 CelesTrak 星历的真实比例 3D 卫星轨道。",
+      download_harmony_sub: "HarmonyOS · 已上架",
+      download_harmony_title: "华为应用市场下载",
+      download_ios_sub: "iOS · App Store",
+      download_ios_status: "审核中",
+      download_ios_title: "即将上架",
       hero_cta_guide: "快速使用说明",
       hero_cta_privacy: "阅读隐私政策",
       hero_meta_1: "134 大地基准面",
@@ -97,17 +102,22 @@
     en: {
       meta_title: "GNSS Pro — Free, Ad-Free & Private GNSS & 3D Orbit Tool",
       meta_description:
-        "GNSS Pro is a free, ad-free, privacy-first iOS positioning and satellite orbit utility featuring 134 geodetic datums, EGM2008 geoid elevation, true-scale 3D CelesTrak orbits, and offline waypoint navigation.",
+        "GNSS Pro is a free, ad-free, privacy-first HarmonyOS & iOS positioning and satellite orbit utility featuring 134 geodetic datums, EGM2008 geoid elevation, true-scale 3D CelesTrak orbits, and offline waypoint navigation.",
       meta_keywords:
-        "GNSS Pro,GPS Status,BeiDou,Galileo,GLONASS,UTM,MGRS,USNG,Maidenhead,Datum,EGM2008,Sky Plot,3D Satellite Orbits,CelesTrak,Compass,Waypoint,GPX,Free,Ad-Free,Private,Offline,iOS",
+        "GNSS Pro,GPS Status,BeiDou,Galileo,GLONASS,UTM,MGRS,USNG,Maidenhead,Datum,EGM2008,Sky Plot,3D Satellite Orbits,CelesTrak,Compass,Waypoint,GPX,Free,Ad-Free,Private,Offline,HarmonyOS,iOS",
       nav_features: "Features",
       nav_guide: "User Guide",
       nav_privacy: "Privacy Policy",
       nav_contact: "Contact",
-      hero_badge: "iOS 17+ · Privacy First · On-Device Processing",
+      hero_badge: "HarmonyOS · iOS · Privacy First · On-Device Processing",
       hero_title: "Precision Positioning, Built for Clarity",
       hero_subtitle:
         "A dark instrument-style GNSS utility designed for outdoor exploration, field surveying, and astronomy. Includes 134 datums, EGM2008 geoid model, and true-scale 3D satellite orbits powered by CelesTrak ephemeris.",
+      download_harmony_sub: "HarmonyOS · Available Now",
+      download_harmony_title: "Huawei AppGallery",
+      download_ios_sub: "iOS · App Store",
+      download_ios_status: "In Review",
+      download_ios_title: "Coming Soon",
       hero_cta_guide: "Quick User Guide",
       hero_cta_privacy: "Privacy Policy",
       hero_meta_1: "134 Datums",

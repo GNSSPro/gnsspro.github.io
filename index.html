@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GNSS Pro — 免费无广告、隐私优先的 GNSS 定位与 3D 轨道工具</title>
-  <meta name="description" content="GNSS Pro 是一款永久免费、无广告、零位置上传的 iOS 专业 GNSS 定位与轨道工具，支持 134 个大地基准面、EGM2008 高程模型、真实比例 3D CelesTrak 卫星轨道与离线航点导航。" />
-  <meta name="keywords" content="GNSS Pro,北斗定位,GPS定位,星图,卫星轨道,3D地球,坐标转换,UTM,MGRS,USNG,Maidenhead,EGM2008,大地基准面,罗盘,航点导航,GPX,免费,无广告,离线隐私,CelesTrak,iOS" />
+  <meta name="description" content="GNSS Pro 是一款免费、无广告、零位置上传的 HarmonyOS 与 iOS 专业 GNSS 定位与轨道工具，支持 134 个大地基准面、EGM2008 高程模型、真实比例 3D CelesTrak 卫星轨道与离线航点导航。" />
+  <meta name="keywords" content="GNSS Pro,北斗定位,GPS定位,星图,卫星轨道,3D地球,坐标转换,UTM,MGRS,USNG,Maidenhead,EGM2008,大地基准面,罗盘,航点导航,GPX,免费,无广告,离线隐私,CelesTrak,HarmonyOS,鸿蒙,iOS" />
   <meta name="author" content="GNSS Pro" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#080d16" />
   <link rel="canonical" href="https://gnsspro.github.io/" />
   <link rel="apple-touch-icon" href="assets/favicon.png" />
   <meta property="og:site_name" content="GNSS Pro" />
-  <meta property="og:title" content="GNSS Pro — Free, Ad-Free &amp; Private GNSS Tool for iOS" />
+  <meta property="og:title" content="GNSS Pro — Free, Ad-Free &amp; Private GNSS Tool for HarmonyOS &amp; iOS" />
   <meta property="og:description" content="134 geodetic datums, EGM2008 5′ geoid elevation, true-scale 3D CelesTrak satellite orbits, and offline waypoint navigation — free, ad-free, zero location uploads." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://gnsspro.github.io/" />
@@ -23,7 +23,7 @@
   <meta property="og:locale" content="zh_CN" />
   <meta property="og:locale:alternate" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="GNSS Pro — Free, Ad-Free &amp; Private GNSS Tool for iOS" />
+  <meta name="twitter:title" content="GNSS Pro — Free, Ad-Free &amp; Private GNSS Tool for HarmonyOS &amp; iOS" />
   <meta name="twitter:description" content="134 datums, EGM2008 geoid elevation, true-scale 3D CelesTrak orbits, and offline waypoints. Zero ads, zero tracking." />
   <meta name="twitter:image" content="https://gnsspro.github.io/assets/og-cover.png" />
   <script type="application/ld+json">
@@ -31,12 +31,12 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "GNSS Pro",
-    "operatingSystem": "iOS 17.0+",
+    "operatingSystem": ["HarmonyOS", "iOS 17.0+"],
     "applicationCategory": "NavigationApplication",
     "inLanguage": ["zh-Hans", "en"],
     "url": "https://gnsspro.github.io/",
     "image": "https://gnsspro.github.io/assets/og-cover.png",
-    "description": "Free, ad-free, privacy-first GNSS positioning and orbital prediction tool for iOS with 134 datums, EGM2008 5' geoid elevation, true-scale 3D CelesTrak satellite orbits, and offline GPX/JSON waypoint navigation.",
+    "description": "Free, ad-free, privacy-first GNSS positioning and orbital prediction tool for HarmonyOS and iOS with 134 datums, EGM2008 5' geoid elevation, true-scale 3D CelesTrak satellite orbits, and offline GPX/JSON waypoint navigation.",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -176,15 +176,41 @@
         </div>
         <div class="badge">
           <span class="badge-dot" aria-hidden="true"></span>
-          <span data-i18n="hero_badge">iOS 17+ · 隐私优先 · 本地离线计算</span>
+          <span data-i18n="hero_badge">HarmonyOS · iOS · 隐私优先 · 本地离线计算</span>
         </div>
         <h1 data-i18n="hero_title">精密定位，尽在掌握</h1>
         <p class="hero-subtitle" data-i18n="hero_subtitle">
           专为户外探索、野外测绘与天文观测打造的暗色仪器风格 GNSS 工具。集成 134 个大地基准面、EGM2008 水准面模型与基于 CelesTrak 星历的真实比例 3D 卫星轨道。
         </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#guide" data-i18n="hero_cta_guide">快速使用说明</a>
-          <a class="btn btn-secondary" href="privacy.html" data-i18n="hero_cta_privacy">阅读隐私政策</a>
+        <div class="hero-downloads">
+          <a class="store-btn store-btn-primary" href="https://appgallery.huawei.com/app/detail?id=cn.rickytan.beidoupro" target="_blank" rel="noopener noreferrer" data-store="harmonyos">
+            <svg class="store-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 8h12l1 12H5L6 8Z"/>
+              <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+              <circle cx="12" cy="14" r="2.2"/>
+            </svg>
+            <span class="store-text">
+              <span class="store-label" data-i18n="download_harmony_sub">HarmonyOS · 已上架</span>
+              <span class="store-name" data-i18n="download_harmony_title">华为应用市场下载</span>
+            </span>
+          </a>
+          <div class="store-btn store-btn-disabled" role="status" aria-disabled="true" data-store="ios">
+            <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M16.365 12.64c-.022-2.208 1.805-3.273 1.887-3.324-1.032-1.509-2.633-1.714-3.197-1.737-1.351-.137-2.658.804-3.346.804-.7 0-1.76-.786-2.902-.765-1.482.022-2.858.87-3.618 2.2-1.554 2.695-.397 6.674 1.106 8.855.739 1.069 1.612 2.265 2.756 2.222 1.113-.045 1.53-.714 2.874-.714 1.334 0 1.721.714 2.885.691 1.196-.022 1.951-1.08 2.677-2.153.854-1.24 1.2-2.448 1.219-2.51-.027-.012-2.32-.892-2.341-3.569ZM14.17 6.133c.608-.741 1.02-1.764.907-2.79-.877.036-1.954.588-2.582 1.319-.558.645-1.053 1.696-.923 2.701.981.076 1.982-.496 2.598-1.23Z"/>
+            </svg>
+            <span class="store-text">
+              <span class="store-label-row">
+                <span class="store-label" data-i18n="download_ios_sub">iOS · App Store</span>
+                <span class="store-status-pill" data-i18n="download_ios_status">审核中</span>
+              </span>
+              <span class="store-name" data-i18n="download_ios_title">即将上架</span>
+            </span>
+          </div>
+        </div>
+        <div class="hero-sublinks">
+          <a href="#guide" data-i18n="hero_cta_guide">快速使用说明</a>
+          <span aria-hidden="true">·</span>
+          <a href="privacy.html" data-i18n="hero_cta_privacy">阅读隐私政策</a>
         </div>
         <div class="hero-meta">
           <span data-i18n="hero_meta_1">134 大地基准面</span>
