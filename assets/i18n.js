@@ -3,9 +3,11 @@
 
   const resources = {
     zh: {
-      meta_title: "GNSS Pro — 暗色仪器级 GNSS 定位与轨道工具",
+      meta_title: "GNSS Pro — 免费无广告、隐私优先的 GNSS 定位与 3D 轨道工具",
       meta_description:
-        "GNSS Pro 是一款面向户外、测绘与天文爱好者的专业 iOS 定位与星历轨道工具，支持 134 个大地基准面、EGM2008 高程模型、3D CelesTrak 卫星轨道预测、离线航点导航与隐私优先的数据处理。",
+        "GNSS Pro 是一款永久免费、无广告、零位置上传的 iOS 专业 GNSS 定位与轨道工具，支持 134 个大地基准面、EGM2008 高程模型、真实比例 3D CelesTrak 卫星轨道预测与离线航点导航。",
+      meta_keywords:
+        "GNSS Pro,北斗定位,GPS定位,星图,卫星轨道,3D地球,坐标转换,UTM,MGRS,USNG,Maidenhead,EGM2008,大地基准面,罗盘,航点导航,GPX,免费,无广告,离线隐私,CelesTrak,iOS",
       nav_features: "功能特性",
       nav_guide: "使用说明",
       nav_privacy: "隐私政策",
@@ -88,9 +90,11 @@
       footer_contact: "联系邮箱"
     },
     en: {
-      meta_title: "GNSS Pro — Dark Instrument GNSS & Orbital Tool for iOS",
+      meta_title: "GNSS Pro — Free, Ad-Free & Private GNSS & 3D Orbit Tool",
       meta_description:
-        "GNSS Pro is a precision iOS positioning and satellite orbit tool featuring 134 geodetic datums, EGM2008 geoid elevation, true-scale 3D CelesTrak orbital predictions, offline waypoint navigation, and privacy-first local processing.",
+        "GNSS Pro is a free, ad-free, privacy-first iOS positioning and satellite orbit utility featuring 134 geodetic datums, EGM2008 geoid elevation, true-scale 3D CelesTrak orbits, and offline waypoint navigation.",
+      meta_keywords:
+        "GNSS Pro,GPS Status,BeiDou,Galileo,GLONASS,UTM,MGRS,USNG,Maidenhead,Datum,EGM2008,Sky Plot,3D Satellite Orbits,CelesTrak,Compass,Waypoint,GPX,Free,Ad-Free,Private,Offline,iOS",
       nav_features: "Features",
       nav_guide: "User Guide",
       nav_privacy: "Privacy Policy",
@@ -193,6 +197,16 @@
 
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute("content", dict.meta_description);
+    const metaKeywords = document.querySelector('meta[name="keywords"]');
+    if (metaKeywords && dict.meta_keywords) metaKeywords.setAttribute("content", dict.meta_keywords);
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute("content", dict.meta_title);
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) ogDesc.setAttribute("content", dict.meta_description);
+    const twTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twTitle) twTitle.setAttribute("content", dict.meta_title);
+    const twDesc = document.querySelector('meta[name="twitter:description"]');
+    if (twDesc) twDesc.setAttribute("content", dict.meta_description);
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
