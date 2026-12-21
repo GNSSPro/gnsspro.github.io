@@ -59,7 +59,7 @@
       privacy_title: "隐私政策",
       privacy_desc: "GNSS Pro 坚持最小化数据原则：我们不运营用户账号服务器，也不收集、出售或上传您的实时位置。",
       policy_effective: "生效与更新日期：2026-12-21",
-      policy_app: "适用应用：GNSS Pro（cn.rickytan.beidoupro）",
+      policy_app: "适用应用：GNSS Pro（iOS）",
       policy_1_title: "1. 本地处理与数据存储",
       policy_1_p1:
         "应用请求定位（CoreLocation）、方向/罗盘传感器（CoreMotion）权限，仅用于在设备本地实时计算并展示坐标、海拔、速度、精度、方位、太阳位置及航点指引。",
@@ -147,7 +147,7 @@
       privacy_desc:
         "GNSS Pro follows a strict data-minimization principle: we operate no user account servers and never collect, sell, or upload your live location.",
       policy_effective: "Effective & Updated: 2026-12-21",
-      policy_app: "Applies to: GNSS Pro (cn.rickytan.beidoupro)",
+      policy_app: "Applies to: GNSS Pro (iOS)",
       policy_1_title: "1. On-Device Processing & Storage",
       policy_1_p1:
         "Location (CoreLocation) and heading/motion sensors (CoreMotion) are used exclusively on your device to calculate and display coordinates, altitude, speed, accuracy, heading, solar geometry, and waypoint bearings.",

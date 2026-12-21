@@ -1,6 +1,6 @@
 # GNSS Pro Official Website
 
-Static bilingual (Chinese / English) landing page, quick user guide, and privacy policy for **GNSS Pro** (`cn.rickytan.beidoupro`).
+Static bilingual (Chinese / English) landing page, quick user guide, and privacy policy for **GNSS Pro** (iOS).
 
 - URL: `https://gnsspro.github.io`
 - Privacy Policy: `https://gnsspro.github.io/#privacy`
