@@ -58,12 +58,12 @@
       privacy_eyebrow: "PRIVACY POLICY",
       privacy_title: "隐私政策",
       privacy_desc: "GNSS Pro 坚持最小化数据原则：我们不运营用户账号服务器，也不收集、出售或上传您的实时位置。",
-      policy_effective: "生效与更新日期：2026-12-21",
+      policy_effective: "生效与更新日期：2026-12-21（修订 2）",
       policy_app: "适用应用：GNSS Pro（iOS）",
       policy_1_title: "1. 本地处理与数据存储",
       policy_1_p1:
-        "应用请求定位（CoreLocation）、方向/罗盘传感器（CoreMotion）权限，仅用于在设备本地实时计算并展示坐标、海拔、速度、精度、方位、太阳位置及航点指引。",
-      policy_1_li_1: "您的位置轨迹、航点数据、精度评估记录、偏好设置与诊断日志均仅保存在您的设备本地沙盒内。",
+        "应用请求定位与方向/罗盘（CoreLocation）以及气压计/运动与健身（CoreMotion，CMAltimeter）权限，仅用于在设备本地实时计算并展示坐标、海拔、气压与气压估算海拔、速度、精度、方位、太阳位置及航点指引。",
+      policy_1_li_1: "您的位置轨迹、航点数据、精度评估记录、气压校准值（参考海平面气压 QNH）、偏好设置与诊断日志均仅保存在您的设备本地沙盒内。",
       policy_1_li_2: "我们不会将您的位置信息、设备标识符或使用行为上传至开发者服务器，也没有集成第三方广告或行为统计 SDK。",
       policy_2_title: "2. 仅在您主动触发时发生的联网行为",
       policy_2_p1: "除以下由您明确操作触发的请求外，应用可完全离线使用：",
@@ -78,7 +78,7 @@
         "当您通过系统分享面板分享坐标文本、地图链接（Apple、Google、OpenStreetMap、高德、百度、腾讯）或导出 GPX/JSON/CSV 文件时，所选数据将直接交给您指定的接收应用或服务。分享内容可能包含精确经纬度，请在分享前自行确认接收方。",
       policy_4_title: "4. 权限控制与数据删除",
       policy_4_p1:
-        "您可以随时在 iOS“设置 → 隐私与安全性 → 定位服务”中关闭或收回定位权限；也可以在应用内删除航点或记录，或通过卸载应用彻底清除所有本地保存的数据与缓存。",
+        "您可以随时在 iOS“设置 → 隐私与安全性 → 定位服务”中关闭或收回定位权限，在“设置 → 隐私与安全性 → 运动与健身”中关闭气压计权限；也可以在应用内删除航点或记录，或通过卸载应用彻底清除所有本地保存的数据与缓存。",
       policy_5_title: "5. 政策更新与联系我们",
       policy_5_p1:
         "如本隐私政策有重大更新，我们会更新本页面的修订日期，并在应用内提示您重新查阅与确认。如对隐私保护有任何疑问，请通过下方邮箱联系我们。",
@@ -151,13 +151,13 @@
       privacy_title: "Privacy Policy",
       privacy_desc:
         "GNSS Pro follows a strict data-minimization principle: we operate no user account servers and never collect, sell, or upload your live location.",
-      policy_effective: "Effective & Updated: 2026-12-21",
+      policy_effective: "Effective & Updated: 2026-12-21 (Rev. 2)",
       policy_app: "Applies to: GNSS Pro (iOS)",
       policy_1_title: "1. On-Device Processing & Storage",
       policy_1_p1:
-        "Location (CoreLocation) and heading/motion sensors (CoreMotion) are used exclusively on your device to calculate and display coordinates, altitude, speed, accuracy, heading, solar geometry, and waypoint bearings.",
+        "Location and heading/compass (CoreLocation) as well as barometer / Motion & Fitness (CoreMotion, CMAltimeter) permissions are used exclusively on your device to calculate and display coordinates, altitude, atmospheric pressure and barometric altitude, speed, accuracy, heading, solar geometry, and waypoint bearings.",
       policy_1_li_1:
-        "Your location history, waypoints, accuracy evaluations, display preferences, and diagnostic logs stay strictly inside your device's local app sandbox.",
+        "Your location history, waypoints, accuracy evaluations, barometric calibration (reference sea-level pressure QNH), display preferences, and diagnostic logs stay strictly inside your device's local app sandbox.",
       policy_1_li_2:
         "We do not transmit your location, device identifiers, or usage analytics to developer servers, and the app contains zero third-party ad or tracking SDKs.",
       policy_2_title: "2. Optional Network Actions Triggered by You",
@@ -173,7 +173,7 @@
         "When you share text snapshots, map links (Apple, Google, OpenStreetMap, Amap, Baidu, Tencent), or export GPX/JSON/CSV files via the system Share Sheet, the selected data is handed directly to the app or service you choose. Please review recipients before sharing precise coordinates.",
       policy_4_title: "4. Permissions & Deleting Your Data",
       policy_4_p1:
-        "You may revoke location permissions anytime in iOS Settings → Privacy & Security → Location Services. You can delete waypoints and records inside the app, or uninstall the app to permanently remove all locally stored data and caches.",
+        "You may revoke location permissions anytime in iOS Settings → Privacy & Security → Location Services, and disable barometer access in Settings → Privacy & Security → Motion & Fitness. You can delete waypoints and records inside the app, or uninstall the app to permanently remove all locally stored data and caches.",
       policy_5_title: "5. Changes & Contact",
       policy_5_p1:
         "If this Privacy Policy changes materially, we will update the revision date on this page and prompt you to review it in the app. For any privacy questions, please reach out via the email below.",
